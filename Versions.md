@@ -2,8 +2,8 @@ The aim is to follow [SemVer](https://semver.org) with the NuGet customizations 
 
 # Pull requests
 
-Pull requests have the suffix -pull-request.{pull-request-number}, so pull request #10 would have the suffix -pull-request.10.
+Pull requests have the suffix `-pull-request.{pull-request-number}`, so pull request #10 would have the suffix `-pull-request.10`.
 
 # Features
 
-Feature branches use the suffix -feature.{feature-branch-name], so the feature branch features/awesome-new-feature would have the package suffix -feature.awesome-new-feature.
+Feature branches use the suffix `-feature.{feature-branch-name}`, so the feature branch `features/awesome-new-feature` would have the package suffix `-feature.awesome-new-feature`.
