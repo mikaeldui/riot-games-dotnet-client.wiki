@@ -2,6 +2,9 @@
 | --- | --- | --- | --- |
 | NuGet.org | ![MikaelDui.RiotGames.Client on NuGet.org][nuget.org-mdrgc-badge] | ![Camille.RiotGames on NuGet.org][nuget.org-crg-badge]
 | Daily Test | [![Daily Test (@main)][daily-test-mdrgc-badge]][daily-test-mdrgc-link] | [![CI][daily-test-crg-badge]][daily-test-crg-link] |
+| RGAPI | Partial | ✅ | ❌ |
+| LCU | Partial | Partial | ✅ |
+| In-game | ❌ | ✅ | ❌ |
 
 [nuget.org-mdrgc-badge]: https://img.shields.io/nuget/v/MikaelDui.RiotGames.Client.svg?style=flat-square&label=nuget
 [nuget.org-crg-badge]: https://img.shields.io/nuget/v/Camille.RiotGames.svg?style=flat-square&label=nuget
