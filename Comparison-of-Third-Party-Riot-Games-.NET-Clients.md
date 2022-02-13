@@ -10,7 +10,7 @@
 | Latest version | ![nuget.org-v-mdrgc-badge] | ![nuget.org-v-crg-badge] | ![nuget.org-v-plcu-badge] | 
 | Dependencies | ![nuget.org-deps-mdrgc-badge] | ![nuget.org-deps-crg-badge] | ![nuget.org-deps-plcu-badge] |
 | Downloads | ![nuget.org-dt-mdrgc-badge] | ![nuget.org-dt-crg-badge] | ![nuget.org-dt-plcu-badge] |
-| SourceRank | ![nuget.org-sr-mdrgc-badge] | ![nuget.org-sr-crg-badge] | ![nuget.org-sr-plcu-badge] |
+| [SourceRank][libsio-sourcerank] | ![nuget.org-sr-mdrgc-badge] | ![nuget.org-sr-crg-badge] | ![nuget.org-sr-plcu-badge] |
 | **Features** |
 | RG-API | Partial | ✅ | ❌ |
 | LCU HTTP | Partial | ✅ | ✅ |
@@ -49,3 +49,5 @@
 [gh-daily-test-mdrgc-link]: https://github.com/mikaeldui/riot-games-dotnet-client/actions/workflows/daily-test.main.yml "Daily Test (@main)"
 [gh-daily-test-crg-badge]: https://github.com/MingweiSamuel/Camille/actions/workflows/ci.yml/badge.svg "CI"
 [gh-daily-test-crg-link]: https://github.com/MingweiSamuel/Camille/actions/workflows/ci.yml "CI"
+
+[libsio-sourcerank]: https://docs.libraries.io/overview.html#sourcerank
