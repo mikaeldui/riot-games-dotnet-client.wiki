@@ -1,5 +1,5 @@
 # General
-| | MikaelDui.RiotGames.Client | Camille.RiotGames | PoniLCU |
+| | MikaelDui.RiotGames.Client | Camille | PoniLCU |
 | --- | --- | --- | --- |
 | **GitHub** |
 | Last Commit | ![gh-last-commit-mdrgc-badge] | ![gh-last-commit-crg-badge] |
