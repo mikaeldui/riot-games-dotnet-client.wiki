@@ -27,7 +27,7 @@
 | Last Commit | ![gh-last-commit-c-badge] | ![gh-last-commit-rs-badge] | 
 | Last Release | ![gh-last-release-c-badge] | ![gh-last-release-rs-badge] | 
 | Stars | ![gh-stars-c-badge] | ![gh-stars-rs-badge] |
-| Live Tests | [![CI][gh-daily-test-c-badge]][gh-daily-test-c-link] | ❌ |
+| Live Tests | [![CI][gh-daily-test-c-badge]][gh-daily-test-c-link] | ![appveyor-rs-tests-badge] |
 | **NuGet.org** | 
 | Latest version | ![nuget.org-v-crg-badge] | ![nuget.org-v-rs-badge] |
 | Dependencies | ![nuget.org-deps-crg-badge] | ![nuget.org-deps-rs-badge] | 
@@ -127,5 +127,7 @@
 [gh-daily-test-mdrgc-link]: https://github.com/mikaeldui/riot-games-dotnet-client/actions/workflows/daily-test.main.yml "Daily Test (@main)"
 [gh-daily-test-c-badge]: https://github.com/MingweiSamuel/Camille/actions/workflows/ci.yml/badge.svg "CI"
 [gh-daily-test-c-link]: https://github.com/MingweiSamuel/Camille/actions/workflows/ci.yml "CI"
+
+[appveyor-rs-tests-badge]: https://img.shields.io/appveyor/build/BenFradet/riotsharp
 
 [libsio-sourcerank]: https://docs.libraries.io/overview.html#sourcerank
