@@ -66,7 +66,7 @@
 
 [nuget.org-sr-mdrgc-badge]: https://img.shields.io/librariesio/sourcerank/nuget/MikaelDui.RiotGames.Client.svg
 [nuget.org-sr-crg-badge]: https://img.shields.io/librariesio/sourcerank/nuget/Camille.RiotGames.svg
-[nuget.org-sr-lcu-badge]: https://img.shields.io/librariesio/sourcerank/nuget/Camille.Lcu.svg
+[nuget.org-sr-clcu-badge]: https://img.shields.io/librariesio/sourcerank/nuget/Camille.Lcu.svg
 [nuget.org-sr-plcu-badge]: https://img.shields.io/librariesio/sourcerank/nuget/PoniLCu.svg
 
 [gh-daily-test-mdrgc-badge]: https://github.com/mikaeldui/riot-games-dotnet-client/actions/workflows/daily-test.main.yml/badge.svg "Daily Test (@main)"
