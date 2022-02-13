@@ -2,14 +2,14 @@
 | | MikaelDui.RiotGames.Client | Camille | PoniLCU |
 | --- | --- | --- | --- |
 | **GitHub** |
-| Last Commit | ![gh-last-commit-mdrgc-badge] | ![gh-last-commit-crg-badge] |
-| Last Release | ![gh-last-release-mdrgc-badge] | ![gh-last-release-mdrgc-badge] |
-| Stars | ![gh-stars-mdrgc-badge] | ![gh-stars-crg-badge]
+| Last Commit | ![gh-last-commit-mdrgc-badge] | ![gh-last-commit-crg-badge] | ![gh-last-commit-plcu-badge] |
+| Last Release | ![gh-last-release-mdrgc-badge] | ![gh-last-release-mdrgc-badge] | ![gh-last-release-plcu-badge] |
+| Stars | ![gh-stars-mdrgc-badge] | ![gh-stars-crg-badge] | ![gh-stars-plcu-badge] |
 | Daily Test | [![Daily Test (@main)][gh-daily-test-mdrgc-badge]][gh-daily-test-mdrgc-link] | [![CI][gh-daily-test-crg-badge]][gh-daily-test-crg-link] | ❌
 | **NuGet.org** | 
-| Latest version | ![nuget.org-v-mdrgc-badge] | ![nuget.org-v-crg-badge] | 
-| Dependencies | ![nuget.org-deps-mdrgc-badge] | ![nuget.org-deps-crg-badge] |
-| Downloads | ![nuget.org-dt-mdrgc-badge] | ![nuget.org-dt-crg-badge]
+| Latest version | ![nuget.org-v-mdrgc-badge] | ![nuget.org-v-crg-badge] | ![nuget.org-v-plcu-badge] | 
+| Dependencies | ![nuget.org-deps-mdrgc-badge] | ![nuget.org-deps-crg-badge] | ![nuget.org-deps-plcu-badge] |
+| Downloads | ![nuget.org-dt-mdrgc-badge] | ![nuget.org-dt-crg-badge] | ![nuget.org-dt-plcu-badge] |
 | **Features** |
 | RG-API | Partial | ✅ | ❌ |
 | LCU HTTP | Partial | ✅ | ✅ |
