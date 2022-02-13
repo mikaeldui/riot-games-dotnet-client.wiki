@@ -11,7 +11,8 @@
 | Downloads | ![nuget.org-dt-mdrgc-badge] | ![nuget.org-dt-crg-badge]
 | **Features** |
 | RG-API | Partial | ✅ | ❌ |
-| LCU | Partial | Partial | ✅ |
+| LCU HTTP | Partial | ✅ | ✅ |
+| LCU WAMP | ✅ | ✅ | ✅ |
 | In-game | ❌ | ✅ | ❌ |
 
 [gh-last-commit-mdrgc-badge]: https://img.shields.io/github/last-commit/mikaeldui/riot-games-dotnet-client
