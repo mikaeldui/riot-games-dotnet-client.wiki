@@ -3,6 +3,7 @@
 | --- | --- | --- | --- |
 | **GitHub** |
 | Last Commit | ![gh-last-commit-mdrgc-badge] | ![gh-last-commit-crg-badge] |
+| Last Release | ![gh-last-release-mdrgc-badge] | ![gh-last-release-mdrgc-badge] |
 | Stars | ![gh-stars-mdrgc-badge] | ![gh-stars-crg-badge]
 | Daily Test | [![Daily Test (@main)][gh-daily-test-mdrgc-badge]][gh-daily-test-mdrgc-link] | [![CI][gh-daily-test-crg-badge]][gh-daily-test-crg-link] |
 | **NuGet.org** | 
@@ -15,6 +16,9 @@
 
 [gh-last-commit-mdrgc-badge]: https://img.shields.io/github/last-commit/mikaeldui/riot-games-dotnet-client
 [gh-last-commit-crg-badge]: https://img.shields.io/github/last-commit/MingweiSamuel/Camille
+
+[gh-last-release-mdrgc-badge]: https://img.shields.io/github/release-date/mikaeldui/riot-games-dotnet-client
+[gh-last-release-crg-badge]: https://img.shields.io/github/release-date/MingweiSamuel/Camille
 
 [gh-stars-mdrgc-badge]: https://img.shields.io/github/stars/mikaeldui/riot-games-dotnet-client?style=social
 [gh-stars-crg-badge]: https://img.shields.io/github/stars/MingweiSamuel/Camille?style=social
