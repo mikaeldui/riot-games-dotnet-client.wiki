@@ -21,16 +21,16 @@
 
 # RGAPI-specific
 
-| | [Camille.RiotGames][nuget.org-crg] | [RiotSharp][nuget.org-rs]
-| --- | --- |
+| | [Camille.RiotGames][nuget.org-crg] | [RiotSharp][nuget.org-rs] |
+| --- | --- | --- |
 | **GitHub** |
 | Last Commit | ![gh-last-commit-c-badge] | ![gh-last-commit-rs-badge] | 
 | Last Release | ![gh-last-release-c-badge] | ![gh-last-release-rs-badge] | 
 | Stars | ![gh-stars-c-badge] | ![gh-stars-rs-badge] |
-| Live Tests | [![CI][gh-daily-test-c-badge]][gh-daily-test-c-link] | ❌
+| Live Tests | [![CI][gh-daily-test-c-badge]][gh-daily-test-c-link] | ❌ |
 | **NuGet.org** | 
 | Latest version | ![nuget.org-v-crg-badge] | ![nuget.org-v-rs-badge] |
-| Dependencies | ![nuget.org-deps-crg-badge] |  ![nuget.org-deps-rs-badge] | 
+| Dependencies | ![nuget.org-deps-crg-badge] | ![nuget.org-deps-rs-badge] | 
 | Downloads | ![nuget.org-dt-crg-badge] | ![nuget.org-dt-rs-badge] | 
 | [SourceRank][libsio-sourcerank] | ![nuget.org-sr-crg-badge] | ![nuget.org-sr-rs-badge] |
 
