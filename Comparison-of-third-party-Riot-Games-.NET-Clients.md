@@ -8,6 +8,7 @@
 | Daily Test | [![Daily Test (@main)][gh-daily-test-mdrgc-badge]][gh-daily-test-mdrgc-link] | [![CI][gh-daily-test-crg-badge]][gh-daily-test-crg-link] |
 | **NuGet.org** | 
 | Latest version | ![nuget.org-v-mdrgc-badge] | ![nuget.org-v-crg-badge] | 
+| Dependencies | ![nuget.org-deps-mdrgc-badge] | ![nuget.org-deps-crg-badge] |
 | Downloads | ![nuget.org-dt-mdrgc-badge] | ![nuget.org-dt-crg-badge]
 | **Features** |
 | RG-API | Partial | ✅ | ❌ |
@@ -26,6 +27,9 @@
 
 [nuget.org-mdrgc-badge]: https://img.shields.io/nuget/MikaelDui.RiotGames.Client.svg?style=flat-square&label=nuget
 [nuget.org-crg-badge]: https://img.shields.io/nuget/Camille.RiotGames.svg?style=flat-square&label=nuget
+
+[nuget.org-deps-mdrgc-badge]: https://img.shields.io/librariesio/release/nuget/MikaelDui.RiotGames.Client
+[nuget.org-deps-crg-badge]: https://img.shields.io/librariesio/release/nuget/Camille.RiotGames
 
 [nuget.org-v-mdrgc-badge]: https://img.shields.io/nuget/v/MikaelDui.RiotGames.Client.svg?style=flat-square&label=nuget
 [nuget.org-v-crg-badge]: https://img.shields.io/nuget/v/Camille.RiotGames.svg?style=flat-square&label=nuget
