@@ -1,7 +1,7 @@
 *Work in progress. Many projects are currently missing.*
 
 # General
-| | MikaelDui.RiotGames.Client | Camille |
+| | [MikaelDui.RiotGames.Client][gh-mdrgc] | [Camille][gh-c] |
 | --- | --- | --- |
 | **GitHub** |
 | Last Commit | ![gh-last-commit-mdrgc-badge] | ![gh-last-commit-c-badge]
@@ -21,7 +21,7 @@
 
 # RGAPI-specific
 
-| | Camille.RiotGames |
+| | [Camille.RiotGames][nuget.org-crg] |
 | --- | --- |
 | **GitHub** |
 | Last Commit | ![gh-last-commit-c-badge] |
@@ -38,7 +38,7 @@
 
 ## LCU-specific
 
-| | Camille.Lcu | PoniLCU |
+| | [Camille.Lcu][nuget.org-clcu] | [PoniLCU][nuget.org-plcu] |
 | --- | --- | --- |
 | **GitHub** |
 | Last Commit | ![gh-last-commit-c-badge] | ![gh-last-commit-plcu-badge] |
@@ -56,7 +56,7 @@
 
 ## In-Game-specific
 
-| | Camille.LolGame |
+| | [Camille.LolGame][nuget.org-crg] |
 | --- | --- |
 | **GitHub** |
 | Last Commit | ![gh-last-commit-c-badge]
@@ -69,6 +69,9 @@
 | Downloads | ![nuget.org-dt-clg-badge] | 
 | [SourceRank][libsio-sourcerank] | ![nuget.org-sr-clg-badge] |
 
+[gh-mdrgc]: https://github.com/mikaeldui/riot-games-dotnet-client
+[rg-c]: https://github.com/MingweiSamuel/Camille
+
 [gh-last-commit-mdrgc-badge]: https://img.shields.io/github/last-commit/mikaeldui/riot-games-dotnet-client.svg
 [gh-last-commit-c-badge]: https://img.shields.io/github/last-commit/MingweiSamuel/Camille.svg
 [gh-last-commit-plcu-badge]: https://img.shields.io/github/last-commit/Ponita0/PoniLCU.svg
@@ -80,6 +83,12 @@
 [gh-stars-mdrgc-badge]: https://img.shields.io/github/stars/mikaeldui/riot-games-dotnet-client.svg?style=social
 [gh-stars-c-badge]: https://img.shields.io/github/stars/MingweiSamuel/Camille.svg?style=social
 [gh-stars-plcu-badge]: https://img.shields.io/github/stars/Ponita0/PoniLCU.svg?style=social
+
+[nuget.org-mdrgc]: https://www.nuget.org/packages/MikaelDui.RiotGames.Client
+[nuget.org-crg]: https://www.nuget.org/packages/Camille.RiotGames
+[nuget.org-clcu]: https://www.nuget.org/packages/Camille.Lcu
+[nuget.org-clg]: https://www.nuget.org/packages/Camille.LolGame
+[nuget.org-plcu]: https://www.nuget.org/packages/PoniLCU
 
 [nuget.org-deps-mdrgc-badge]: https://img.shields.io/librariesio/release/nuget/MikaelDui.RiotGames.Client.svg
 [nuget.org-deps-crg-badge]: https://img.shields.io/librariesio/release/nuget/Camille.RiotGames.svg
