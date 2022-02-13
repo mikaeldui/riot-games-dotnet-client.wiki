@@ -1,7 +1,7 @@
 # General
 | | MikaelDui.RiotGames.Client | Camille.RiotGames | PoniLCU |
 | --- | --- | --- | --- |
-| **GitHub** | ![gh-mdrgc
+| **GitHub** |
 | Last Commit | ![gh-last-commit-mdrgc-badge] | ![gh-last-commit-crg-badge] |
 | Stars | ![gh-stars-mdrgc-badge] | ![gh-stars-crg-badge]
 | **NuGet.org** | 
