@@ -10,6 +10,7 @@
 | Latest version | ![nuget.org-v-mdrgc-badge] | ![nuget.org-v-crg-badge] | ![nuget.org-v-plcu-badge] | 
 | Dependencies | ![nuget.org-deps-mdrgc-badge] | ![nuget.org-deps-crg-badge] | ![nuget.org-deps-plcu-badge] |
 | Downloads | ![nuget.org-dt-mdrgc-badge] | ![nuget.org-dt-crg-badge] | ![nuget.org-dt-plcu-badge] |
+| SourceRank | ![nuget.org-sr-mdrgc-badge] | ![nuget.org-sr-crg-badge] | ![nuget.org-sr-plcu-badge] |
 | **Features** |
 | RG-API | Partial | ✅ | ❌ |
 | LCU HTTP | Partial | ✅ | ✅ |
@@ -39,6 +40,10 @@
 [nuget.org-dt-mdrgc-badge]: https://img.shields.io/nuget/dt/MikaelDui.RiotGames.Client.svg?label=downloads
 [nuget.org-dt-crg-badge]: https://img.shields.io/nuget/dt/Camille.RiotGames.svg?label=downloads
 [nuget.org-dt-plcu-badge]: https://img.shields.io/nuget/dt/PoniLCU.svg?label=downloads
+
+[nuget.org-sr-mdrgc-badge]: https://img.shields.io/librariesio/sourcerank/nuget/MikaelDui.RiotGames.Client.svg
+[nuget.org-sr-crg-badge]: https://img.shields.io/librariesio/sourcerank/nuget/Camille.RiotGames.svg
+[nuget.org-sr-plcu-badge]: https://img.shields.io/librariesio/sourcerank/nuget/PoniLCu.svg
 
 [gh-daily-test-mdrgc-badge]: https://github.com/mikaeldui/riot-games-dotnet-client/actions/workflows/daily-test.main.yml/badge.svg "Daily Test (@main)"
 [gh-daily-test-mdrgc-link]: https://github.com/mikaeldui/riot-games-dotnet-client/actions/workflows/daily-test.main.yml "Daily Test (@main)"
