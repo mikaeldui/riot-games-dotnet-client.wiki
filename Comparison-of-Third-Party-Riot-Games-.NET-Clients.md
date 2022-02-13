@@ -19,7 +19,24 @@
 | LCU WAMP | ✅ | ✅ |
 | In-game | ❌ | ✅ |
 
-# LCU-specific
+# RGAPI-specific
+
+| | MikaelDui.RiotGames.Client | Camille |
+| --- | --- | --- |
+| **GitHub** |
+| Last Commit | ![gh-last-commit-mdrgc-badge] | ![gh-last-commit-c-badge]
+| Last Release | ![gh-last-release-mdrgc-badge] | ![gh-last-release-c-badge]
+| Stars | ![gh-stars-mdrgc-badge] | ![gh-stars-c-badge]
+| Live Tests | [![Daily Test (@main)][gh-daily-test-mdrgc-badge]][gh-daily-test-mdrgc-link] | [![CI][gh-daily-test-c-badge]][gh-daily-test-c-link] |
+| **NuGet.org** | 
+| Latest version | ![nuget.org-v-mdrgc-badge] | ![nuget.org-v-crg-badge] |
+| Dependencies | ![nuget.org-deps-mdrgc-badge] | ![nuget.org-deps-crg-badge] | 
+| Downloads | ![nuget.org-dt-mdrgc-badge] | ![nuget.org-dt-crg-badge] | 
+| [SourceRank][libsio-sourcerank] | ![nuget.org-sr-mdrgc-badge] | ![nuget.org-sr-crg-badge] |
+
+# League of Legends
+
+## LCU-specific
 
 | | Camille.Lcu | PoniLCU |
 | --- | --- | --- |
@@ -37,6 +54,21 @@
 | LCU HTTP | ✅ | ✅ |
 | LCU WAMP | ✅ | ✅ |
 
+## In-Game-specific
+
+| | Camille.LolGame |
+| --- | --- |
+| **GitHub** |
+| Last Commit | ![gh-last-commit-c-badge]
+| Last Release | ![gh-last-release-c-badge]
+| Stars | ![gh-stars-c-badge]
+| Live Tests | [![CI][gh-daily-test-c-badge]][gh-daily-test-c-link] |
+| **NuGet.org** | 
+| Latest version | ![nuget.org-v-clg-badge] |
+| Dependencies | ![nuget.org-deps-clg-badge] | 
+| Downloads | ![nuget.org-dt-clg-badge] | 
+| [SourceRank][libsio-sourcerank] | ![nuget.org-sr-clg-badge] |
+
 [gh-last-commit-mdrgc-badge]: https://img.shields.io/github/last-commit/mikaeldui/riot-games-dotnet-client.svg
 [gh-last-commit-c-badge]: https://img.shields.io/github/last-commit/MingweiSamuel/Camille.svg
 [gh-last-commit-plcu-badge]: https://img.shields.io/github/last-commit/Ponita0/PoniLCU.svg
@@ -52,21 +84,25 @@
 [nuget.org-deps-mdrgc-badge]: https://img.shields.io/librariesio/release/nuget/MikaelDui.RiotGames.Client.svg
 [nuget.org-deps-crg-badge]: https://img.shields.io/librariesio/release/nuget/Camille.RiotGames.svg
 [nuget.org-deps-clcu-badge]: https://img.shields.io/librariesio/release/nuget/Camille.Lcu.svg
+[nuget.org-deps-clg-badge]: https://img.shields.io/librariesio/release/nuget/Camille.LolGame.svg
 [nuget.org-deps-plcu-badge]: https://img.shields.io/librariesio/release/nuget/PoniLCu.svg
 
 [nuget.org-v-mdrgc-badge]: https://img.shields.io/nuget/v/MikaelDui.RiotGames.Client.svg?label=version
 [nuget.org-v-crg-badge]: https://img.shields.io/nuget/v/Camille.RiotGames.svg?label=version
 [nuget.org-v-clcu-badge]: https://img.shields.io/nuget/v/Camille.Lcu.svg?label=version
+[nuget.org-v-clg-badge]: https://img.shields.io/nuget/v/Camille.LolGame.svg?label=version
 [nuget.org-v-plcu-badge]: https://img.shields.io/nuget/v/PoniLCU.svg?label=version
 
 [nuget.org-dt-mdrgc-badge]: https://img.shields.io/nuget/dt/MikaelDui.RiotGames.Client.svg?label=downloads
 [nuget.org-dt-crg-badge]: https://img.shields.io/nuget/dt/Camille.RiotGames.svg?label=downloads
 [nuget.org-dt-clcu-badge]: https://img.shields.io/nuget/dt/Camille.Lcu.svg?label=downloads
+[nuget.org-dt-clg-badge]: https://img.shields.io/nuget/dt/Camille.LolGame.svg?label=downloads
 [nuget.org-dt-plcu-badge]: https://img.shields.io/nuget/dt/PoniLCU.svg?label=downloads
 
 [nuget.org-sr-mdrgc-badge]: https://img.shields.io/librariesio/sourcerank/nuget/MikaelDui.RiotGames.Client.svg
 [nuget.org-sr-crg-badge]: https://img.shields.io/librariesio/sourcerank/nuget/Camille.RiotGames.svg
 [nuget.org-sr-clcu-badge]: https://img.shields.io/librariesio/sourcerank/nuget/Camille.Lcu.svg
+[nuget.org-sr-clg-badge]: https://img.shields.io/librariesio/sourcerank/nuget/Camille.LolGame.svg
 [nuget.org-sr-plcu-badge]: https://img.shields.io/librariesio/sourcerank/nuget/PoniLCu.svg
 
 [gh-daily-test-mdrgc-badge]: https://github.com/mikaeldui/riot-games-dotnet-client/actions/workflows/daily-test.main.yml/badge.svg "Daily Test (@main)"
