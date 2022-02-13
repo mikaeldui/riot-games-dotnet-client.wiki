@@ -70,7 +70,7 @@
 | [SourceRank][libsio-sourcerank] | ![nuget.org-sr-clg-badge] |
 
 [gh-mdrgc]: https://github.com/mikaeldui/riot-games-dotnet-client
-[rg-c]: https://github.com/MingweiSamuel/Camille
+[gh-c]: https://github.com/MingweiSamuel/Camille
 
 [gh-last-commit-mdrgc-badge]: https://img.shields.io/github/last-commit/mikaeldui/riot-games-dotnet-client.svg
 [gh-last-commit-c-badge]: https://img.shields.io/github/last-commit/MingweiSamuel/Camille.svg
