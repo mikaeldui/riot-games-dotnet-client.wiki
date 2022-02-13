@@ -21,18 +21,18 @@
 
 # RGAPI-specific
 
-| | MikaelDui.RiotGames.Client | Camille |
-| --- | --- | --- |
+| | Camille.RiotGames |
+| --- | --- |
 | **GitHub** |
-| Last Commit | ![gh-last-commit-mdrgc-badge] | ![gh-last-commit-c-badge]
-| Last Release | ![gh-last-release-mdrgc-badge] | ![gh-last-release-c-badge]
-| Stars | ![gh-stars-mdrgc-badge] | ![gh-stars-c-badge]
-| Live Tests | [![Daily Test (@main)][gh-daily-test-mdrgc-badge]][gh-daily-test-mdrgc-link] | [![CI][gh-daily-test-c-badge]][gh-daily-test-c-link] |
+| Last Commit | ![gh-last-commit-c-badge] |
+| Last Release | ![gh-last-release-c-badge] |
+| Stars | ![gh-stars-c-badge] |
+| Live Tests | [![CI][gh-daily-test-c-badge]][gh-daily-test-c-link] |
 | **NuGet.org** | 
-| Latest version | ![nuget.org-v-mdrgc-badge] | ![nuget.org-v-crg-badge] |
-| Dependencies | ![nuget.org-deps-mdrgc-badge] | ![nuget.org-deps-crg-badge] | 
-| Downloads | ![nuget.org-dt-mdrgc-badge] | ![nuget.org-dt-crg-badge] | 
-| [SourceRank][libsio-sourcerank] | ![nuget.org-sr-mdrgc-badge] | ![nuget.org-sr-crg-badge] |
+| Latest version | ![nuget.org-v-crg-badge] |
+| Dependencies | ![nuget.org-deps-crg-badge] | 
+| Downloads | ![nuget.org-dt-crg-badge] | 
+| [SourceRank][libsio-sourcerank] | ![nuget.org-sr-crg-badge] |
 
 # League of Legends
 
