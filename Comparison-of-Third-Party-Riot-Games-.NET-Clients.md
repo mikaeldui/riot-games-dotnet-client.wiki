@@ -51,8 +51,8 @@
 | Downloads | ![nuget.org-dt-clcu-badge] | ![nuget.org-dt-plcu-badge] |
 | [SourceRank][libsio-sourcerank] | ![nuget.org-sr-clcu-badge] | ![nuget.org-sr-plcu-badge] |
 | **Features** |
-| LCU HTTP | ✅ | ✅ |
-| LCU WAMP | ✅ | ✅ |
+| HTTP | ✅ | ✅ |
+| WAMP | ✅ | ✅ |
 
 ## In-Game-specific
 
