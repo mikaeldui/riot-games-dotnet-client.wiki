@@ -28,21 +28,17 @@
 [gh-stars-crg-badge]: https://img.shields.io/github/stars/MingweiSamuel/Camille.svg?style=social
 [gh-stars-plcu-badge]: https://img.shields.io/github/stars/Ponita0/PoniLCU.svg?style=social
 
-[nuget.org-mdrgc-badge]: https://img.shields.io/nuget/MikaelDui.RiotGames.Client.svg?style=flat-square&label=nuget
-[nuget.org-crg-badge]: https://img.shields.io/nuget/Camille.RiotGames.svg?style=flat-square&label=nuget
-[nuget.org-plcu-badge]: https://img.shields.io/nuget/PoniLCU.svg?style=flat-square&label=nuget
-
 [nuget.org-deps-mdrgc-badge]: https://img.shields.io/librariesio/release/nuget/MikaelDui.RiotGames.Client.svg
 [nuget.org-deps-crg-badge]: https://img.shields.io/librariesio/release/nuget/Camille.RiotGames.svg
 [nuget.org-deps-plcu-badge]: https://img.shields.io/librariesio/release/nuget/PoniLCu.svg
 
-[nuget.org-v-mdrgc-badge]: https://img.shields.io/nuget/v/MikaelDui.RiotGames.Client.svg?label=nuget
-[nuget.org-v-crg-badge]: https://img.shields.io/nuget/v/Camille.RiotGames.svg?label=nuget
-[nuget.org-v-plcu-badge]: https://img.shields.io/nuget/v/PoniLCU.svg?label=nuget
+[nuget.org-v-mdrgc-badge]: https://img.shields.io/nuget/v/MikaelDui.RiotGames.Client.svg?label=version
+[nuget.org-v-crg-badge]: https://img.shields.io/nuget/v/Camille.RiotGames.svg?label=version
+[nuget.org-v-plcu-badge]: https://img.shields.io/nuget/v/PoniLCU.svg?label=version
 
-[nuget.org-dt-mdrgc-badge]: https://img.shields.io/nuget/dt/MikaelDui.RiotGames.Client.svg?label=nuget
-[nuget.org-dt-crg-badge]: https://img.shields.io/nuget/dt/Camille.RiotGames.svg?label=nuget
-[nuget.org-dt-plcu-badge]: https://img.shields.io/nuget/dt/PoniLCU.svg?label=nuget
+[nuget.org-dt-mdrgc-badge]: https://img.shields.io/nuget/dt/MikaelDui.RiotGames.Client.svg?label=downloads
+[nuget.org-dt-crg-badge]: https://img.shields.io/nuget/dt/Camille.RiotGames.svg?label=downloads
+[nuget.org-dt-plcu-badge]: https://img.shields.io/nuget/dt/PoniLCU.svg?label=downloads
 
 [gh-daily-test-mdrgc-badge]: https://github.com/mikaeldui/riot-games-dotnet-client/actions/workflows/daily-test.main.yml/badge.svg "Daily Test (@main)"
 [gh-daily-test-mdrgc-link]: https://github.com/mikaeldui/riot-games-dotnet-client/actions/workflows/daily-test.main.yml "Daily Test (@main)"
