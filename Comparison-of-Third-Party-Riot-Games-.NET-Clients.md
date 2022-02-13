@@ -78,10 +78,10 @@
 [gh-last-commit-plcu-badge]: https://img.shields.io/github/last-commit/Ponita0/PoniLCU.svg
 [gh-last-commit-rs-badge]: https://img.shields.io/github/last-commit/BenFradet/RiotSharp.svg
 
-[gh-last-release-mdrgc-badge]: https://img.shields.io/github/release-date/mikaeldui/riot-games-dotnet-client.svg
-[gh-last-release-c-badge]: https://img.shields.io/github/release-date/MingweiSamuel/Camille.svg
-[gh-last-release-plcu-badge]: https://img.shields.io/github/release-date/Ponita0/PoniLCU.svg
-[gh-last-release-rs-badge]: https://img.shields.io/github/release-date/BenFradet/RiotSharp.svg
+[gh-last-release-mdrgc-badge]: https://img.shields.io/github/release-date/mikaeldui/riot-games-dotnet-client.svg?label=last+release
+[gh-last-release-c-badge]: https://img.shields.io/github/release-date/MingweiSamuel/Camille.svg?label=last+release
+[gh-last-release-plcu-badge]: https://img.shields.io/github/release-date/Ponita0/PoniLCU.svg?label=last+release
+[gh-last-release-rs-badge]: https://img.shields.io/github/release-date/BenFradet/RiotSharp.svg?label=last+release
 
 [gh-stars-mdrgc-badge]: https://img.shields.io/github/stars/mikaeldui/riot-games-dotnet-client.svg?style=social
 [gh-stars-c-badge]: https://img.shields.io/github/stars/MingweiSamuel/Camille.svg?style=social
